@@ -13,3 +13,5 @@
 * Music Information Retrieval Tutorial - https://www.upf.edu/web/mtg/mir-overview-recent-developments-future
 * Downie, J. Stephen (2008). The Music Information Retrieval Evaluation Exchange (2005-2007): A window into music information retrieval research.Acoustical Science and Technology 29 (4): 247-255. Available at: http://dx.doi.org/10.1250/ast.29.247
 * Downie, J. Stephen, Andreas F. Ehmann, Mert Bay and M. Cameron Jones. (2010). The Music Information Retrieval Evaluation eXchange: Some Observations and Insights. Advances in Music Information Retrieval Vol. 274, pp. 93-115 Available at: http://bit.ly/KpM5u5
+* Educational materials about MIR - http://www.ismir.net/educational-materials.php
+
