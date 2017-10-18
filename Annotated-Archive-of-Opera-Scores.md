@@ -1,0 +1,1 @@
+* A SOFTWARE FRAMEWORK FOR MUSICAL DATA AUGMENTATION - https://bmcfee.github.io/papers/ismir2015_augmentation.pdf
