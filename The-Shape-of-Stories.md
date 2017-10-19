@@ -5,13 +5,13 @@ First is an old (and very entertaining) lecture of Kurt Vonnegut talking about t
 * Machine-Generated Concept Maps - https://arxiv.org/pdf/1210.7599.pdf
 * The Shapes of Stories (what shapes do wikipedia articles have? how does the shape/s help to build/reinforce context?)
  * Overview of Vonegut's story shapes: http://www.mayaeilam.com/2012/01/01/the-shapes-of-stories-a-kurt-vonnegut-infographic/
- * Vonnegut presenting his idea: https://www.youtube.com/watch?v=oP3c1h8v2ZQ
- * Paper where researchers modeled stories into shapes: https://arxiv.org/abs/1606.07772
+  * Vonnegut presenting his idea: https://www.youtube.com/watch?v=oP3c1h8v2ZQ
+  * Paper where researchers modeled stories into shapes: https://arxiv.org/abs/1606.07772
 * Can we build a contextual model using Mythology and use it as the basis for the Wikipedia articles Q&A? Are there connections that lead to an ability to better answer questions that require additional contextual knowledge? For example is an association made between "Parliament" and "King Arthur's Court" as a governing entity? Does such a connection improve frequency of correct answers that require additional knowledge beyond syntax?
 Mythology on Project Gutenberg - 
- * https://www.gutenberg.org/wiki/Mythology_(Bookshelf)
- * https://www.gutenberg.org/wiki/Folklore_(Bookshelf)
- * https://www.gutenberg.org/wiki/Arthurian_Legends_(Bookshelf)
+  * https://www.gutenberg.org/wiki/Mythology_(Bookshelf)
+  * https://www.gutenberg.org/wiki/Folklore_(Bookshelf)
+  * https://www.gutenberg.org/wiki/Arthurian_Legends_(Bookshelf)
 * Explainable AI paper (visualizing DL)  - https://arxiv.org/pdf/1708.08296.pdf
 * Computational Folkloristics - https://cacm.acm.org/magazines/2012/7/151230-computational-folkloristics/fulltext
 * Using the Emotional Arcs (previously linked paper) for Twitter Sentiment analysis - http://www.uvm.edu/~cdanfort/research/andy-reagan-phd-dissertation.pdf
