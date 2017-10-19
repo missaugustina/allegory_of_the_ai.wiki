@@ -7,6 +7,7 @@ Problem - For the initial exploration, I don't want to manually annotate stories
 * NLP in R (see Named Entity Recognition) https://rpubs.com/lmullen/nlp-chapter
 * NLP models - http://datacube.wu.ac.at/
 * Skip-thought vectors - https://arxiv.org/abs/1506.06726
+  * Github: https://github.com/ryankiros/skip-thoughts
 * Machine-Generated Concept Maps - https://arxiv.org/pdf/1210.7599.pdf
 * The Shapes of Stories (what shapes do wikipedia articles have? how does the shape/s help to build/reinforce context?)
   * Overview of Vonegut's story shapes: http://www.mayaeilam.com/2012/01/01/the-shapes-of-stories-a-kurt-vonnegut-infographic/
