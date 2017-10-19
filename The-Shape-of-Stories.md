@@ -6,6 +6,7 @@ Problem - For the initial exploration, I don't want to manually annotate stories
 
 * NLP in R (see Named Entity Recognition) https://rpubs.com/lmullen/nlp-chapter
 * NLP models - http://datacube.wu.ac.at/
+* Gensim - https://radimrehurek.com/gensim/index.html
 * Skip-thought vectors - https://arxiv.org/abs/1506.06726
   * Github: https://github.com/ryankiros/skip-thoughts
   * Paragraph2vec - https://cs.stanford.edu/~quocle/paragraph_vector.pdf
