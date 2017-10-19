@@ -1,5 +1,7 @@
 While I believe text-based learning is not sufficient for true "understanding" and "reasoning", this is where a lot of advanced work has already been done. Ultimately the goal is to derive the archetypal structures in stories from symbols like musical notation and sound frequencies. The exploration here focuses on doing this archetypal structure extraction using NLP and other text processing methods (per Squad). The resulting model should then be applied to real life situations (again, see Squad - https://rajpurkar.github.io/SQuAD-explorer/)
 
+Once symbolic archetypal extraction has occurred, results can be compared with this initial work and tested using the same methods (like Squad).
+
 Problem - For the initial exploration, I don't want to manually annotate stories. In fact I really don't want to have to manually annotate them at all (that's the problem using musical notation is supposed to solve). Are there already "trained models" I can use that will recognize components of stories?
 
 * NLP in R (see Named Entity Recognition) https://rpubs.com/lmullen/nlp-chapter
