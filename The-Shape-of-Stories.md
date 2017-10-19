@@ -1,6 +1,9 @@
-First is an old (and very entertaining) lecture of Kurt Vonnegut talking about the shapes of stories: https://youtu.be/oP3c1h8v2ZQ
+While I believe text-based learning is not sufficient for true "understanding" and "reasoning", this is where a lot of advanced work has already been done. Ultimately the goal is to derive the archetypal structures in stories from symbols like musical notation and sound frequencies. The exploration here focuses on doing this archetypal structure extraction using NLP and other text processing methods (per Squad). The resulting model should then be applied to real life situations (again, see Squad - https://rajpurkar.github.io/SQuAD-explorer/)
+
+Problem - I don't want to manually annotate stories at this stage. Are there already "trained models" I can use that will recognize components of stories?
 
 * NLP in R (see Named Entity Recognition) https://rpubs.com/lmullen/nlp-chapter
+* NLP models - http://datacube.wu.ac.at/
 * Skip-thought vectors - https://arxiv.org/abs/1506.06726
 * Machine-Generated Concept Maps - https://arxiv.org/pdf/1210.7599.pdf
 * The Shapes of Stories (what shapes do wikipedia articles have? how does the shape/s help to build/reinforce context?)
@@ -18,6 +21,3 @@ Mythology on Project Gutenberg -
 * Semantic analysis of folklore to identify commonalities - https://users.cs.fiu.edu/~markaf/doc/j4.finlayson.2016.jaf.129.55.pdf
  
 ^^ seeing if I can find an existing model or code to build on for the "mythological model" idea
-
-
-Problem - I don't want to manually annotate stories at this stage. Are there already "trained models" I can use that will recognize components of stories?
