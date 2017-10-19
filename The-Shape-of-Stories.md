@@ -1,3 +1,23 @@
 First is an old (and very entertaining) lecture of Kurt Vonnegut talking about the shapes of stories: https://youtu.be/oP3c1h8v2ZQ
 
-Then a paper that took these ideas and applied them to literature. https://arxiv.org/abs/1606.07772
+* NLP in R (see Named Entity Recognition) https://rpubs.com/lmullen/nlp-chapter
+* Skip-thought vectors - https://arxiv.org/abs/1506.06726
+* Machine-Generated Concept Maps - https://arxiv.org/pdf/1210.7599.pdf
+* The Shapes of Stories (what shapes do wikipedia articles have? how does the shape/s help to build/reinforce context?)
+ * Overview of Vonegut's story shapes: http://www.mayaeilam.com/2012/01/01/the-shapes-of-stories-a-kurt-vonnegut-infographic/
+ * Vonnegut presenting his idea: https://www.youtube.com/watch?v=oP3c1h8v2ZQ
+ * Paper where researchers modeled stories into shapes: https://arxiv.org/abs/1606.07772
+* Can we build a contextual model using Mythology and use it as the basis for the Wikipedia articles Q&A? Are there connections that lead to an ability to better answer questions that require additional contextual knowledge? For example is an association made between "Parliament" and "King Arthur's Court" as a governing entity? Does such a connection improve frequency of correct answers that require additional knowledge beyond syntax?
+Mythology on Project Gutenberg - 
+ * https://www.gutenberg.org/wiki/Mythology_(Bookshelf)
+ * https://www.gutenberg.org/wiki/Folklore_(Bookshelf)
+ * https://www.gutenberg.org/wiki/Arthurian_Legends_(Bookshelf)
+* Explainable AI paper (visualizing DL)  - https://arxiv.org/pdf/1708.08296.pdf
+* Computational Folkloristics - https://cacm.acm.org/magazines/2012/7/151230-computational-folkloristics/fulltext
+* Using the Emotional Arcs (previously linked paper) for Twitter Sentiment analysis - http://www.uvm.edu/~cdanfort/research/andy-reagan-phd-dissertation.pdf
+* Semantic analysis of folklore to identify commonalities - https://users.cs.fiu.edu/~markaf/doc/j4.finlayson.2016.jaf.129.55.pdf
+ 
+^^ seeing if I can find an existing model or code to build on for the "mythological model" idea
+
+
+Problem - I don't want to manually annotate stories at this stage. Are there already "trained models" I can use that will recognize components of stories?
