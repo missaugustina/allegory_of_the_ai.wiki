@@ -25,5 +25,3 @@ Mythology on Project Gutenberg -
 * Computational Folkloristics - https://cacm.acm.org/magazines/2012/7/151230-computational-folkloristics/fulltext
 * Using the Emotional Arcs (previously linked paper) for Twitter Sentiment analysis - http://www.uvm.edu/~cdanfort/research/andy-reagan-phd-dissertation.pdf
 * Semantic analysis of folklore to identify commonalities (Can we use Named Entity Recognition to identify "dramatis personae"?)  - https://users.cs.fiu.edu/~markaf/doc/j4.finlayson.2016.jaf.129.55.pdf
- 
-^^ seeing if I can find an existing model or code to build on for the "mythological model" idea
