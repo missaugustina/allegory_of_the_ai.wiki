@@ -11,7 +11,6 @@ Problem - For the initial exploration, I don't want to manually annotate stories
   * Github: https://github.com/ryankiros/skip-thoughts
   * Paragraph2vec - https://cs.stanford.edu/~quocle/paragraph_vector.pdf
   * sent2vec using fasttext - https://github.com/epfml/sent2vec/
-* Machine-Generated Concept Maps - https://arxiv.org/pdf/1210.7599.pdf
 * The Shapes of Stories (what shapes do wikipedia articles have? how does the shape/s help to build/reinforce context?)
   * Overview of Vonegut's story shapes: http://www.mayaeilam.com/2012/01/01/the-shapes-of-stories-a-kurt-vonnegut-infographic/
   * Vonnegut presenting his idea: https://www.youtube.com/watch?v=oP3c1h8v2ZQ
@@ -21,7 +20,6 @@ Mythology on Project Gutenberg -
   * https://www.gutenberg.org/wiki/Mythology_(Bookshelf)
   * https://www.gutenberg.org/wiki/Folklore_(Bookshelf)
   * https://www.gutenberg.org/wiki/Arthurian_Legends_(Bookshelf)
-* Explainable AI paper (visualizing DL)  - https://arxiv.org/pdf/1708.08296.pdf
 * Computational Folkloristics - https://cacm.acm.org/magazines/2012/7/151230-computational-folkloristics/fulltext
 * Using the Emotional Arcs (previously linked paper) for Twitter Sentiment analysis - http://www.uvm.edu/~cdanfort/research/andy-reagan-phd-dissertation.pdf
 * Semantic analysis of folklore to identify commonalities (Can we use Named Entity Recognition to identify "dramatis personae"?)  - https://users.cs.fiu.edu/~markaf/doc/j4.finlayson.2016.jaf.129.55.pdf
