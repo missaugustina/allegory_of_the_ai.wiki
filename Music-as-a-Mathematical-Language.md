@@ -1,7 +1,7 @@
 1. AI == programming language
 1. programming language == synthetic mathematical language of the intellect
 1. art precedes language; emotion transcends language
-1. music == synthetic mathematical language of the human soul
+1. music == synthetic mathematical language of emotion
 
 ## Music as a Synthetic, Mathematical Language
 
