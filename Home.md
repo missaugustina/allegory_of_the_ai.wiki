@@ -1,1 +1,1 @@
-Welcome to the allegory_of_the_ai wiki!
+Moved to https://github.com/allegory-of-the-ai/brainstorming/wiki
