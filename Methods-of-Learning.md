@@ -1,1 +1,1 @@
-* Hierarchical Learning (in movement) - https://blog.openai.com/learning-a-hierarchy/
+https://github.com/allegory-of-the-ai/brainstorming/wiki
